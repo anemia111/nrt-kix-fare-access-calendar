@@ -1,51 +1,51 @@
 {
   "jetstar-airport-timing": {
     "hash": "e6d60553031c4d4ec045ec6d808d06a4741f00c410bbd6cfba44600f2df258bd",
-    "etag": "\"10njvk4qqmsbnkb\"",
+    "etag": "\"eule75r44jbnkb\"",
     "lastModified": null,
-    "checkedAt": "2026-12-09T05:52:52.182Z",
-    "lastCheckedAt": "2026-12-09T05:52:52.182Z"
+    "checkedAt": "2026-12-10T09:44:46.995Z",
+    "lastCheckedAt": "2026-12-10T09:44:46.995Z"
   },
   "jetstar-nrt-t3": {
     "hash": "f1886a7816b9b324f80b94e42f9145e0e8b20164486223490293e41c8f584f04",
-    "etag": "\"skcvkbels1e18o\"",
+    "etag": "\"qltbuhenhwe18o\"",
     "lastModified": null,
-    "checkedAt": "2026-12-09T05:52:53.585Z",
-    "lastCheckedAt": "2026-12-09T05:52:53.585Z"
+    "checkedAt": "2026-12-10T09:44:48.292Z",
+    "lastCheckedAt": "2026-12-10T09:44:48.292Z"
   },
   "ana-domestic-checkin": {
     "hash": "b4fd91c7019bf46144c8dbc43d01b9a1ec8dab343cbcc2c16885581f3d1af7ef",
-    "etag": "W/\"8ec95-6622d034f3de0-gzip\"",
-    "lastModified": "Wed, 09 Dec 2026 05:48:48 GMT",
-    "checkedAt": "2026-12-09T05:52:54.357Z",
-    "lastCheckedAt": "2026-12-09T05:52:54.357Z"
+    "etag": "\"8ec95-66243cdc6374e-gzip\"",
+    "lastModified": "Thu, 10 Dec 2026 09:00:14 GMT",
+    "checkedAt": "2026-12-10T09:44:50.275Z",
+    "lastCheckedAt": "2026-12-10T09:44:50.275Z"
   },
   "narita-terminal-t3": {
     "hash": "801a7fd822e2fabde8df8712f74871716738fec5c206d71a9039ccc3ff4d90ec",
     "etag": "\"r3ffjtk1xb3940\"",
     "lastModified": null,
-    "checkedAt": "2026-12-09T05:52:55.958Z",
-    "lastCheckedAt": "2026-12-09T05:52:55.958Z"
+    "checkedAt": "2026-12-10T09:44:51.222Z",
+    "lastCheckedAt": "2026-12-10T09:44:51.222Z"
   },
   "kansai-terminal-t2": {
     "hash": "a69bbf89a090194c451331becedabd3d46c67e59e914a9cc64fcf99c7a77ed26",
     "etag": "\"1790035408-gzip\"",
     "lastModified": "Tue, 22 Sep 2026 00:03:28 GMT",
     "checkedAt": "2026-09-22T00:10:28.057Z",
-    "lastCheckedAt": "2026-12-09T05:52:57.056Z"
+    "lastCheckedAt": "2026-12-10T09:44:52.376Z"
   },
   "cao-holidays-page": {
     "hash": "29e810e5632a78410823d6bc8494ab707649d5cd4edbabf08acd4ff95a1ee4cb",
-    "etag": "\"50ca-6525e1a2c3758\"",
+    "etag": "\"50ca-6525e1a2c33bc\"",
     "lastModified": "Fri, 22 May 2026 01:39:39 GMT",
-    "checkedAt": "2026-12-09T05:52:57.354Z",
-    "lastCheckedAt": "2026-12-09T05:52:57.354Z"
+    "checkedAt": "2026-12-10T09:44:52.647Z",
+    "lastCheckedAt": "2026-12-10T09:44:52.647Z"
   },
   "cao-holidays-csv": {
     "hash": "7f1eadaa10f8a2b57050292cd2ee73410b1f51c8876a6974c90ddc20f37c6350",
-    "etag": "\"5422-649cc6d5b552a\"",
+    "etag": "\"5422-649cc6d5b61b9\"",
     "lastModified": "Mon, 02 Feb 2026 00:30:17 GMT",
-    "checkedAt": "2026-12-09T05:52:59.051Z",
-    "lastCheckedAt": "2026-12-09T05:52:59.051Z"
+    "checkedAt": "2026-12-10T09:44:54.328Z",
+    "lastCheckedAt": "2026-12-10T09:44:54.328Z"
   }
 }
